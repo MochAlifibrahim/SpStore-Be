@@ -10,7 +10,7 @@ const pesananRoutes = require("./routes/pesananRoutes");
 const productRoutes = require("./routes/productRoutes");
 const transactionRoutes = require("./routes/transactionRoutes");
 const exportRoutes = require("./routes/exportRoutes");
-const adminRoutes = require("./routes/adminRoutes");  // ← TAMBAHKAN INI
+const adminRoutes = require("./routes/adminRoutes");  
 
 const app = express();
 

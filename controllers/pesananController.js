@@ -4,9 +4,7 @@ const db = require('../config/db');
 // Diskon untuk member (10%)
 const DISKON_MEMBER = 0.10;
 
-// ======================
-// CREATE PESANAN
-// ======================
+
 const createPesanan = async (req, res) => {
   const connection = await db.getConnection();
   try {
@@ -161,9 +159,6 @@ const createPesanan = async (req, res) => {
   }
 };
 
-// ======================
-// GET ALL PESANAN (Admin)
-// ======================
 const getAllPesanan = async (req, res) => {
   try {
     const page = parseInt(req.query.page) || 1;
@@ -215,9 +210,6 @@ const getAllPesanan = async (req, res) => {
   }
 };
 
-// ======================
-// GET PESANAN BY USER (Member)
-// ======================
 const getPesananByUser = async (req, res) => {
   try {
     const user_id = req.user.id;
@@ -259,9 +251,6 @@ const getPesananByUser = async (req, res) => {
   }
 };
 
-// ======================
-// GET PESANAN BY ID
-// ======================
 const getPesananById = async (req, res) => {
   try {
     const { id } = req.params;
@@ -316,9 +305,6 @@ const getPesananById = async (req, res) => {
   }
 };
 
-// ======================
-// UPDATE STATUS PESANAN (Admin)
-// ======================
 const updateStatusPesanan = async (req, res) => {
   try {
     const { id } = req.params;
